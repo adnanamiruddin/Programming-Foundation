@@ -8,7 +8,7 @@ public class Day4Demo1 {
 
   public static void main(String[] args) {
     if (args.length < 1) {
-      System.out.println("Usage: Java Day2Demo6.java <filename>");
+      System.out.println("Usage: Error Java Day2Demo6.java <filename>");
       return;
     } else {
       String filename = args[0];

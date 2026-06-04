@@ -22,7 +22,7 @@ class TestLoanAssessment(unittest.TestCase):
 
     # 4. Test logic Not Eligible by Age
     def test_customer_not_eligible_by_age(self):
-        result = validate_customer_by_age_and_income(18, 10_000_000)
+        result = validate_customer_by_age_and_income(18, 11_000_000)
         self.assertEqual(result, "Not Eligible")
 
 
